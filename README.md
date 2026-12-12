@@ -17,7 +17,19 @@ An [n8n](https://n8n.io/) community node for the **Lycorax APIs**:
 
 Follow the [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) and install the package `n8n-nodes-lycorax`.
 
-In n8n: **Settings → Community Nodes → Install**, enter `n8n-nodes-lycorax`, and confirm.
+In n8n: **Settings → Community Nodes → Install**, enter `n8n-nodes-lycorax`, and confirm. (The npm package is being published; until it appears on npm, use the manual install below.)
+
+### Manual install (self-hosted n8n)
+
+Download the package from the [latest GitHub release](https://github.com/J0L30/n8n-nodes-lycorax/releases/latest), then in your n8n custom folder:
+
+```bash
+mkdir -p ~/.n8n/custom && cd ~/.n8n/custom
+npm init -y   # only the first time
+npm install https://github.com/J0L30/n8n-nodes-lycorax/releases/download/v0.1.0/n8n-nodes-lycorax-0.1.0.tgz
+```
+
+Restart n8n and search for **Lycorax** in the nodes panel. The package has zero runtime dependencies.
 
 ## Credentials
 
