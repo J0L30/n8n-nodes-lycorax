@@ -1,0 +1,69 @@
+{
+	"name": "n8n-nodes-lycorax",
+	"version": "0.1.0",
+	"description": "n8n community node for Lycorax: image SEO and alt text audits of a web page, plus domain reputation (RDAP, DNS, SPF, DMARC) and availability checks.",
+	"license": "MIT",
+	"homepage": "https://github.com/J0L30/n8n-nodes-lycorax#readme",
+	"bugs": {
+		"url": "https://github.com/J0L30/n8n-nodes-lycorax/issues"
+	},
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"lycorax",
+		"image-seo",
+		"alt-text",
+		"seo-audit",
+		"domain",
+		"rdap",
+		"dmarc",
+		"spf",
+		"domain-availability"
+	],
+	"author": {
+		"name": "Youssef Ferri (Lycorax Technologies)",
+		"url": "https://github.com/J0L30",
+		"email": "freejosephe@gmail.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/J0L30/n8n-nodes-lycorax.git"
+	},
+	"engines": {
+		"node": ">=20.15"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease",
+		"test:live": "node test/live-smoke.mjs"
+	},
+	"files": [
+		"dist",
+		"!dist/**/*.tsbuildinfo"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/LycoraxApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Lycorax/Lycorax.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "^1.5.5",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

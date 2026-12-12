@@ -1,0 +1,29 @@
+{
+	"node": "n8n-nodes-lycorax.lycorax",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Development"],
+	"alias": [
+		"SEO",
+		"alt text",
+		"image audit",
+		"domain",
+		"RDAP",
+		"DMARC",
+		"SPF",
+		"domain availability",
+		"typosquat"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/J0L30/n8n-nodes-lycorax#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/J0L30/n8n-nodes-lycorax#readme"
+			}
+		]
+	}
+}
