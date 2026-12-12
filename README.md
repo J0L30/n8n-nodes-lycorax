@@ -21,12 +21,12 @@ In n8n: **Settings → Community Nodes → Install**, enter `n8n-nodes-lycorax`,
 
 ### Manual install (self-hosted n8n)
 
-The packed release is in [`release/`](release/) (checksum in `release/SHA256SUMS`). In your n8n custom folder:
+The packed release is in [`release/`](release/) (checksum in `release/SHA256SUMS`). In your n8n nodes folder (n8n provides `n8n-workflow` itself, so peer installs are skipped):
 
 ```bash
-mkdir -p ~/.n8n/custom && cd ~/.n8n/custom
+mkdir -p ~/.n8n/nodes && cd ~/.n8n/nodes
 npm init -y   # only the first time
-npm install https://raw.githubusercontent.com/J0L30/n8n-nodes-lycorax/main/release/n8n-nodes-lycorax-0.1.0.tgz
+npm install --legacy-peer-deps https://raw.githubusercontent.com/J0L30/n8n-nodes-lycorax/main/release/n8n-nodes-lycorax-0.1.0.tgz
 ```
 
 Restart n8n and search for **Lycorax** in the nodes panel. The package has zero runtime dependencies.
