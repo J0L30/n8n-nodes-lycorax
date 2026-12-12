@@ -26,7 +26,7 @@ Download the package from the [latest GitHub release](https://github.com/J0L30/n
 ```bash
 mkdir -p ~/.n8n/custom && cd ~/.n8n/custom
 npm init -y   # only the first time
-npm install https://github.com/J0L30/n8n-nodes-lycorax/releases/download/v0.1.0/n8n-nodes-lycorax-0.1.0.tgz
+npm install https://github.com/J0L30/n8n-nodes-lycorax/releases/download/download-0.1/n8n-nodes-lycorax-0.1.0.tgz
 ```
 
 Restart n8n and search for **Lycorax** in the nodes panel. The package has zero runtime dependencies.
