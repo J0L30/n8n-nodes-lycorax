@@ -41,6 +41,9 @@ The node uses one credential, **Lycorax API**. First choose the **Key Provider**
 | **ApyHub** | Use [Audit Webpage Images for SEO](https://apyhub.com/freejosephe/service/audit-webpage-images-for-seo) and [Check Domain Availability Across TLDs](https://apyhub.com/freejosephe/service/check-domain-availability-across-tlds) on ApyHub, then copy your API token | Image SEO: Audit Page, Domain: Availability | `apy-token` |
 | **Lycorax Direct** | Gateway keys issued by Lycorax Technologies (one per API) | All four operations | `X-Lycorax-Gateway-Key` |
 
+Also available on [API.market](https://api.market/store/lycorax/domain-reputation-api).
+
+
 Setup:
 
 1. In n8n, open **Credentials → New** and pick **Lycorax API**.
